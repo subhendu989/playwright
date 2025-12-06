@@ -1,0 +1,1 @@
+Playwright script to automate login on the SauceDemo website. It launches a Chromium browser, navigates to the login page, fills in the username and password, and clicks the login button. Useful for practicing web automation and testing workflows in JavaScript.
